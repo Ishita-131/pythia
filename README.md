@@ -23,16 +23,16 @@ Pythia (titled *Financial Forecasting Analytics* in the app) forecasts revenue a
 
 <table>
   <tr>
-    <td width="50%"><img src="screenshots/01-overview.png" alt="Dashboard with a plain-English guide to each forecasting model"><p align="center"><b>Dashboard and plain-English model guide</b></p></td>
-    <td width="50%"><img src="screenshots/02-model-comparison.png" alt="Six-month forecasts from all four models compared on one chart"><p align="center"><b>Four models compared side by side</b></p></td>
+    <td width="50%"><img src="01-overview.png" alt="Dashboard with a plain-English guide to each forecasting model"><p align="center"><b>Dashboard and plain-English model guide</b></p></td>
+    <td width="50%"><img src="02-model-comparison.png" alt="Six-month forecasts from all four models compared on one chart"><p align="center"><b>Four models compared side by side</b></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screenshots/03-scenario-planning.png" alt="Optimistic, baseline, pessimistic and custom revenue scenarios"><p align="center"><b>What-if scenario planning</b></p></td>
-    <td width="50%"><img src="screenshots/04-anomaly-detection.png" alt="Expected versus actual revenue with anomalies highlighted"><p align="center"><b>Anomaly detection</b></p></td>
+    <td width="50%"><img src="03-scenario-planning.png" alt="Optimistic, baseline, pessimistic and custom revenue scenarios"><p align="center"><b>What-if scenario planning</b></p></td>
+    <td width="50%"><img src="04-anomaly-detection.png" alt="Expected versus actual revenue with anomalies highlighted"><p align="center"><b>Anomaly detection</b></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screenshots/05-multi-kpi.png" alt="Revenue, expenses, profit, cash flow and margin forecast together"><p align="center"><b>Multi-KPI tracking</b></p></td>
-    <td width="50%"><img src="screenshots/06-time-series-decomposition.png" alt="Revenue history decomposed into trend, seasonal and residual parts"><p align="center"><b>Time-series decomposition</b></p></td>
+    <td width="50%"><img src="05-multi-kpi.png" alt="Revenue, expenses, profit, cash flow and margin forecast together"><p align="center"><b>Multi-KPI tracking</b></p></td>
+    <td width="50%"><img src="06-time-series-decomposition.png" alt="Revenue history decomposed into trend, seasonal and residual parts"><p align="center"><b>Time-series decomposition</b></p></td>
   </tr>
 </table>
 
