@@ -55,12 +55,12 @@ flowchart LR
 **Forecasting**
 - ARIMA via statsmodels' SARIMAX, with automatic order selection (pmdarima) when available
 - LSTM (TensorFlow/Keras): a single 64-unit layer with dropout and early stopping, trained on a 60/20/20 train/validation/test split and sized for small monthly datasets
-- Random Forest and Ridge regression (scikit-learn) on engineered lag and rolling-average features
+- Random Forest and Ridge regression (scikit-learn) on engineered lag and rolling-average features, built only from months before the one being predicted so no model can see its answer
 - Every model reports MAE, RMSE, R² and MAPE so users can compare them
 
 **Explainability**
-- A method suited to each model: impurity-based importance for Random Forest, coefficient analysis for Ridge, parameter analysis for SARIMAX and perturbation-based temporal importance for the LSTM
-- Results shown as SHAP-style importance charts and waterfall breakdowns, with plain-English explanations
+- A method suited to each model: impurity-based importance for Random Forest, standardised coefficients for Ridge, parameter analysis for SARIMAX and perturbation-based temporal importance for the LSTM
+- Results shown as SHAP-style importance charts and waterfall breakdowns, with plain-English explanations; for Ridge, the breakdown adds up exactly to each month's forecast
 - 95% confidence intervals with data-support and feature-stability measures for each forecast month
 - Counterfactual analysis: set a revenue target and see what would need to change, with feasibility ratings
 - Model cards and a transparency scorecard covering interpretability, reproducibility, auditability, fairness, robustness and documentation
@@ -74,14 +74,14 @@ flowchart LR
 - A demo mode for evaluation without SSO
 
 **Testing**
-- 80 back-end tests (pytest) covering the API, authentication, database, forecasting models and explainability logic
+- 85 back-end tests (pytest) covering the API, authentication, database, forecasting models and explainability logic, including checks that no input uses future data
 - Front-end tests with Jest and React Testing Library
 
 ## By the numbers
 
 | REST endpoints | Forecasting models | React components | Back-end tests | Lines of code |
 |:---:|:---:|:---:|:---:|:---:|
-| 33 | 4 | 19 | 80 | ~10,000 |
+| 33 | 4 | 19 | 85 | ~10,000 |
 
 ## Tech stack
 
